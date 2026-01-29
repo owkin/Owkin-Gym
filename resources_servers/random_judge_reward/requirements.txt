@@ -1,0 +1,2 @@
+# Dependencies for random_judge_reward resource server
+-e nemo-gym[dev] @ ../..

@@ -1,0 +1,2 @@
+# Paths relative to source location
+-e nemo-gym[dev] @ ../../

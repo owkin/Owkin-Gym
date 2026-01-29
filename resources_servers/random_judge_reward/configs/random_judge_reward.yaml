@@ -1,0 +1,9 @@
+random_judge_reward:
+  resources_servers:
+    random_judge_reward:
+      entrypoint: app.py
+      domain: knowledge
+      verified: false
+      description: Random judge evaluating research ideas
+      value: Improve research idea generation by training
+      

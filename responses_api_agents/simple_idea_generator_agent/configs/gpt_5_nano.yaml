@@ -1,0 +1,7 @@
+gpt_5_nano:
+  responses_api_models:
+    openai_model:
+      entrypoint: app.py
+      openai_base_url: ${policy_base_url}
+      openai_api_key: ${policy_api_key}
+      openai_model: gpt-5-nano
